@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opportunity Tracker | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="opportunity-tracker-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="profile.html">My Profile</a>
+                    <a href="portfolio.html">My Portfolio</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html" class="active">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- OPPORTUNITY TRACKER -->
+    <main class="opportunity-container">
+
+        <section class="opportunity-hero">
+
+            <p class="opportunity-eyebrow">YOUR NEXT BIG STEP</p>
+
+            <h1>
+                Find opportunities.<br>
+                <span>Make them happen.</span>
+            </h1>
+
+            <p>
+                Keep track of internships, hackathons, research opportunities
+                and competitions — all in one place.
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="opportunity-stats">
+
+            <div class="opportunity-stat">
+                <span>TOTAL SAVED</span>
+                <h2 id="totalOpportunities">0</h2>
+            </div>
+
+            <div class="opportunity-stat">
+                <span>APPLICATIONS SENT</span>
+                <h2 id="appliedOpportunities">0</h2>
+            </div>
+
+            <div class="opportunity-stat">
+                <span>UPCOMING DEADLINES</span>
+                <h2 id="upcomingDeadlines">0</h2>
+            </div>
+
+            <div class="opportunity-stat">
+                <span>SHORTLISTED</span>
+                <h2 id="shortlistedOpportunities">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- ADD OPPORTUNITY FORM -->
+        <section class="opportunity-form-section">
+
+            <div class="opportunity-heading">
+                <div>
+                    <p class="opportunity-eyebrow">KEEP EVERYTHING ORGANISED</p>
+                    <h2>Add an opportunity</h2>
+                </div>
+            </div>
+
+
+            <form id="opportunityForm">
+
+                <input type="hidden" id="editingOpportunityId">
+
+                <div class="opportunity-form-grid">
+
+                    <div class="opportunity-field full-width">
+
+                        <label for="opportunityTitle">Opportunity name *</label>
+
+                        <input
+                            type="text"
+                            id="opportunityTitle"
+                            placeholder="e.g. Summer Research Internship"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="opportunity-field">
+
+                        <label for="opportunityType">Type *</label>
+
+                        <select id="opportunityType" required>
+
+                            <option value="">Select type</option>
+                            <option value="Internship">Internship</option>
+                            <option value="Hackathon">Hackathon</option>
+                            <option value="Research">Research</option>
+                            <option value="Competition">Competition</option>
+                            <option value="Scholarship">Scholarship</option>
+                            <option value="Workshop">Workshop</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="opportunity-field">
+
+                        <label for="opportunityOrganisation">Organisation</label>
+
+                        <input
+                            type="text"
+                            id="opportunityOrganisation"
+                            placeholder="e.g. Research Lab / Company"
+                            maxlength="100"
+                        >
+
+                    </div>
+
+
+                    <div class="opportunity-field">
+
+                        <label for="opportunityDeadline">Application deadline</label>
+
+                        <input type="date" id="opportunityDeadline">
+
+                    </div>
+
+
+                    <div class="opportunity-field">
+
+                        <label for="opportunityStatus">Application status *</label>
+
+                        <select id="opportunityStatus" required>
+
+                            <option value="Interested">Interested</option>
+                            <option value="Applying">Applying</option>
+                            <option value="Applied">Applied</option>
+                            <option value="Shortlisted">Shortlisted</option>
+                            <option value="Rejected">Rejected</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="opportunity-field full-width">
+
+                        <label for="opportunityLink">
+                            Application / information link
+                        </label>
+
+                        <input
+                            type="url"
+                            id="opportunityLink"
+                            placeholder="https://..."
+                        >
+
+                    </div>
+
+
+                    <div class="opportunity-field full-width">
+
+                        <label for="opportunityNotes">Notes</label>
+
+                        <textarea
+                            id="opportunityNotes"
+                            rows="4"
+                            maxlength="1000"
+                            placeholder="Eligibility, documents required, preparation notes..."
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <div class="opportunity-form-actions">
+
+                    <button
+                        type="button"
+                        id="cancelOpportunityEdit"
+                        hidden
+                    >
+                        Cancel
+                    </button>
+
+                    <button
+                        type="submit"
+                        id="saveOpportunityBtn"
+                    >
+                        + Save opportunity
+                    </button>
+
+                </div>
+
+                <p id="opportunityFormMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- OPPORTUNITY DASHBOARD -->
+        <section class="opportunity-list-section">
+
+            <div class="opportunity-heading">
+
+                <div>
+                    <p class="opportunity-eyebrow">YOUR APPLICATIONS</p>
+                    <h2>Opportunity dashboard</h2>
+                </div>
+
+                <span id="opportunityResultCount">0 opportunities</span>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+            <div class="opportunity-filters">
+
+                <input
+                    type="search"
+                    id="opportunitySearch"
+                    placeholder="Search opportunities..."
+                >
+
+                <select id="opportunityTypeFilter">
+
+                    <option value="All">All types</option>
+                    <option value="Internship">Internships</option>
+                    <option value="Hackathon">Hackathons</option>
+                    <option value="Research">Research</option>
+                    <option value="Competition">Competitions</option>
+                    <option value="Scholarship">Scholarships</option>
+                    <option value="Workshop">Workshops</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+                <select id="opportunityStatusFilter">
+
+                    <option value="All">All statuses</option>
+                    <option value="Interested">Interested</option>
+                    <option value="Applying">Applying</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Shortlisted">Shortlisted</option>
+                    <option value="Rejected">Rejected</option>
+
+                </select>
+
+            </div>
+
+
+            <div id="opportunityList" class="opportunity-list"></div>
+
+
+            <div id="emptyOpportunities" class="empty-opportunities">
+
+                <h3>Your opportunity tracker is ready.</h3>
+
+                <p>Add your first opportunity using the form above.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER SECTION -->
+        <section class="opportunity-footer">
+
+            <h2>Stay curious. Stay prepared.</h2>
+
+            <p>
+                Small steps today can open up unexpected possibilities tomorrow.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script src="opportunity-tracker.js"></script>
+    <script type="module" src="home-auth.js"></script>
+
+    <script src="navbar.js"></script>
+
+</body>
+</html>

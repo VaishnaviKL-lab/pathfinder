@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="profile.html" class="active">My Profile</a>
+                    <a href="portfolio.html">My Portfolio</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PROFILE HERO -->
+    <section class="roadmap-hero">
+
+        <p class="eyebrow">YOUR PATHFINDER PROFILE</p>
+
+        <h1>Your journey. Your identity.</h1>
+
+        <p>
+            Keep your engineering interests and learning journey
+            in one place.
+        </p>
+
+    </section>
+
+
+    <!-- PROFILE CONTENT -->
+    <main class="community-container">
+
+        <section class="create-post">
+
+            <h2>Student Profile</h2>
+
+            <div id="profileLoading">
+                Loading your profile...
+            </div>
+
+            <div id="profileDetails" hidden>
+
+                <p>
+                    <strong>Name:</strong>
+                    <span id="studentName"></span>
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <span id="studentEmail"></span>
+                </p>
+
+                <p>
+                    <strong>Branch:</strong>
+                    <span id="studentBranch"></span>
+                </p>
+
+                <p>
+                    <strong>Year:</strong>
+                    <span id="studentYear"></span>
+                </p>
+
+                <h3>Your interests</h3>
+
+                <div id="studentInterests"></div>
+
+                <p>
+                    <a href="edit-profile.html" class="primary-btn">
+                        Edit Profile →
+                    </a>
+                </p>
+
+            </div>
+
+            <p id="profileMessage" class="auth-message"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Pathfinder — Explore. Learn. Build.</p>
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script type="module" src="profile.js"></script>
+    <script type="module" src="home-auth.js"></script>
+
+   <script src="navbar.js"></script>
+
+</body>
+</html>

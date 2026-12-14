@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Python Coding Lab | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="coding-page">
+
+    <div id="navbar-placeholder"></div>
+
+
+    <!-- CODING LAB -->
+    <main class="coding-container">
+
+
+        <!-- HERO -->
+        <section class="coding-hero">
+
+            <p class="coding-eyebrow">LEARN BY BUILDING</p>
+
+            <h1>
+                Your first step into<br>
+                <span>problem solving.</span>
+            </h1>
+
+            <p>
+                Practise Python, solve challenges and build your
+                programming confidence one problem at a time.
+            </p>
+
+        </section>
+
+
+        <!-- PROGRESS OVERVIEW -->
+        <section class="coding-overview">
+
+            <div>
+                <span>YOUR PROGRESS</span>
+                <h2 id="completedCount">0 / 3</h2>
+                <p>Challenges completed</p>
+            </div>
+
+            <div class="coding-overview-progress">
+
+                <div class="coding-progress-track">
+                    <div id="overallProgress"></div>
+                </div>
+
+                <p id="overallMessage">
+                    Your coding journey starts here.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CODING WORKSPACE -->
+        <section class="coding-workspace">
+
+
+            <!-- CHALLENGE SIDEBAR -->
+            <aside class="challenge-sidebar">
+
+                <p class="coding-section-label">BEGINNER LEVEL</p>
+
+                <h2>Challenges</h2>
+
+
+                <button class="challenge-option active" data-id="1">
+
+                    <span>01</span>
+
+                    <div>
+                        <strong>Add Two Numbers</strong>
+                        <small>Input and output</small>
+                    </div>
+
+                    <span class="challenge-status" id="status-1">○</span>
+
+                </button>
+
+
+                <button class="challenge-option" data-id="2">
+
+                    <span>02</span>
+
+                    <div>
+                        <strong>Even or Odd</strong>
+                        <small>Conditional statements</small>
+                    </div>
+
+                    <span class="challenge-status" id="status-2">○</span>
+
+                </button>
+
+
+                <button class="challenge-option" data-id="3">
+
+                    <span>03</span>
+
+                    <div>
+                        <strong>Largest of Three</strong>
+                        <small>Comparisons</small>
+                    </div>
+
+                    <span class="challenge-status" id="status-3">○</span>
+
+                </button>
+
+
+                <div class="coding-sidebar-note">
+
+                    <strong>Keep experimenting.</strong>
+
+                    <p>
+                        Making mistakes is part of learning to code.
+                    </p>
+
+                </div>
+
+            </aside>
+
+
+            <!-- MAIN EDITOR -->
+            <div class="coding-main">
+
+
+                <!-- CHALLENGE HEADING -->
+                <div class="challenge-heading">
+
+                    <div>
+
+                        <p class="coding-section-label" id="challengeNumber">
+                            CHALLENGE 01
+                        </p>
+
+                        <h2 id="challengeTitle">
+                            Add Two Numbers
+                        </h2>
+
+                    </div>
+
+                    <span class="difficulty-tag">Beginner</span>
+
+                </div>
+
+
+                <!-- PROBLEM DESCRIPTION -->
+                <div class="challenge-description">
+
+                    <h3>Problem</h3>
+
+                    <p id="challengeDescription">
+                        Write a Python program that reads two integers
+                        and prints their sum.
+                    </p>
+
+
+                    <h3>Example</h3>
+
+                    <div class="example-box">
+
+                        <div>
+                            <span>Input</span>
+
+                            <pre id="exampleInput">3
+5</pre>
+                        </div>
+
+                        <div>
+                            <span>Output</span>
+
+                            <pre id="exampleOutput">8</pre>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CODE EDITOR -->
+                <div class="editor-heading">
+
+                    <h3>Your Python code</h3>
+
+                    <span>Python 3</span>
+
+                </div>
+
+
+                <textarea
+                    id="codeEditor"
+                    spellcheck="false"
+                    autocapitalize="off"
+                    autocomplete="off"
+                ></textarea>
+
+
+                <!-- EDITOR BUTTONS -->
+                <div class="editor-actions">
+
+                    <button
+                        id="resetCode"
+                        class="secondary-code-btn"
+                        type="button"
+                    >
+                        Reset code
+                    </button>
+
+                    <button
+                        id="runCode"
+                        class="run-code-btn"
+                        type="button"
+                    >
+                        ▶ Run & Test
+                    </button>
+
+                </div>
+
+
+                <!-- TEST OUTPUT -->
+                <div class="output-section">
+
+                    <div class="output-heading">
+
+                        <h3>Test results</h3>
+
+                        <span id="outputStatus">Not run yet</span>
+
+                    </div>
+
+                    <div id="outputBox" class="output-box">
+                        Your test results will appear here.
+                    </div>
+
+                </div>
+
+
+                <!-- HINT -->
+                <div class="hint-section">
+
+                    <button
+                        id="hintButton"
+                        class="hint-button"
+                        type="button"
+                    >
+                        💡 Show hint
+                    </button>
+
+                    <p id="hintText" hidden></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <section class="coding-footer">
+
+            <h2>Progress comes from practice.</h2>
+
+            <p>
+                Understand the problem. Write the code. Test your thinking.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PYTHON RUNTIME -->
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+
+    <!-- PAGE JAVASCRIPT -->
+    <script src="coding-challenges.js"></script>
+
+    <!-- AUTHENTICATION -->
+    <script type="module" src="home-auth.js"></script>
+
+
+    <script src="navbar.js"></script>
+
+</body>
+</html>

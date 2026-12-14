@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>News & Opportunities | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html" class="active">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="profile.html">My Profile</a>
+                    <a href="portfolio.html">My Portfolio</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- NEWS PAGE -->
+    <main class="news-page">
+
+        <section class="news-hero">
+
+            <p class="section-tag">BEYOND THE CLASSROOM</p>
+
+            <h1>
+                Stay curious.<br>
+                <span>Stay updated.</span>
+            </h1>
+
+            <p>
+                Discover technology updates, research opportunities,
+                internships and competitions that can shape your
+                engineering journey.
+            </p>
+
+        </section>
+
+
+        <section class="news-content">
+
+            <div class="news-heading">
+
+                <div>
+                    <p class="section-tag">EXPLORE WHAT'S NEXT</p>
+                    <h2>Opportunities & Updates</h2>
+                </div>
+
+                <span id="newsCount">0 articles</span>
+
+            </div>
+
+
+            <div class="news-toolbar">
+
+                <input
+                    type="text"
+                    id="newsSearch"
+                    class="news-search"
+                    placeholder="Search AI, robotics, internships..."
+                >
+
+                <button
+                    id="refreshNews"
+                    class="primary-btn"
+                    type="button"
+                >
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <div class="news-filters">
+
+                <button class="news-filter active" data-category="all">
+                    All
+                </button>
+
+                <button class="news-filter" data-category="technology">
+                    Technology
+                </button>
+
+                <button class="news-filter" data-category="research">
+                    Research
+                </button>
+
+                <button class="news-filter" data-category="internship">
+                    Internships
+                </button>
+
+                <button class="news-filter" data-category="competition">
+                    Competitions
+                </button>
+
+            </div>
+
+
+            <p
+                id="newsStatus"
+                class="news-status"
+                aria-live="polite"
+            >
+                Loading the latest updates...
+            </p>
+
+            <div class="news-grid" id="newsGrid"></div>
+
+            <p
+                id="noNews"
+                class="no-news"
+                style="display:none;"
+            >
+                No matching updates found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script type="module" src="news.js"></script>
+    <script type="module" src="home-auth.js"></script>
+
+    <script src="navbar.js"></script>
+
+</body>
+</html>

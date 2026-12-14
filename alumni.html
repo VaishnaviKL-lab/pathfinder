@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mentor Connect | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html" class="active">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="profile.html">My Profile</a>
+                    <a href="portfolio.html">My Portfolio</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- MENTOR PAGE -->
+    <main class="mentor-page">
+
+        <section class="mentor-hero">
+
+            <p class="section-tag">LEARN FROM EXPERIENCE</p>
+
+            <h1>
+                Your journey.<br>
+                <span>Their experience.</span>
+            </h1>
+
+            <p>
+                Connect with experienced people, explore different
+                engineering fields and get guidance for your next step.
+            </p>
+
+        </section>
+
+
+        <section class="mentor-content">
+
+            <div class="news-heading">
+
+                <div>
+                    <p class="section-tag">BUILD YOUR NETWORK</p>
+                    <h2>Explore Mentors</h2>
+                </div>
+
+                <span id="mentorCount">Loading mentors...</span>
+
+            </div>
+
+
+            <input
+                type="text"
+                id="mentorSearch"
+                class="news-search"
+                placeholder="Search by name, domain or expertise..."
+            >
+
+
+            <div class="news-filters mentor-filters">
+
+                <button class="mentor-filter active" data-domain="all">
+                    All
+                </button>
+
+                <button class="mentor-filter" data-domain="AI & ML">
+                    AI & ML
+                </button>
+
+                <button class="mentor-filter" data-domain="Computer Science">
+                    Computer Science
+                </button>
+
+                <button class="mentor-filter" data-domain="Electronics">
+                    Electronics
+                </button>
+
+                <button class="mentor-filter" data-domain="Mechanical">
+                    Mechanical
+                </button>
+
+                <button class="mentor-filter" data-domain="Research">
+                    Research
+                </button>
+
+            </div>
+
+
+            <p
+                id="mentorStatus"
+                class="news-status"
+                aria-live="polite"
+            >
+                Loading mentor profiles...
+            </p>
+
+            <div class="mentor-grid" id="mentorGrid"></div>
+
+            <p
+                id="mentorEmpty"
+                class="no-news"
+                style="display:none;"
+            >
+                No mentors found. Try another search or domain.
+            </p>
+
+
+            <section class="mentor-note">
+
+                <p class="section-tag">
+                    A COMMUNITY THAT GROWS TOGETHER
+                </p>
+
+                <h2>Have experience to share?</h2>
+
+                <p>
+                    Pathfinder can grow into a space where alumni and
+                    experienced engineers volunteer to guide students.
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script type="module" src="alumni.js"></script>
+    <script type="module" src="home-auth.js"></script>
+
+    <script src="navbar.js"></script>
+
+</body>
+</html>

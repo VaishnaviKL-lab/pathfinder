@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Dashboard | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="./explore.html" onclick="console.log('EXPLORE CLICKED')">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html" class="active">Dashboard</a>
+                    <a href="profile.html">My Profile</a>
+                    <a href="portfolio.html">My Portfolio</a>
+                    <a href="achievements.html">Achievements</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- DASHBOARD -->
+    <main class="dashboard-container">
+
+        <!-- WELCOME SECTION -->
+        <section class="dashboard-welcome">
+
+            <div>
+                <p class="dashboard-label">YOUR PERSONAL SPACE</p>
+
+                <h1>
+                    Welcome back,
+                    <span id="welcomeName">Student</span>.
+                </h1>
+
+                <p>Here's an overview of your engineering journey.</p>
+            </div>
+
+            <a href="edit-profile.html" class="dashboard-edit">
+                Edit Profile →
+            </a>
+
+        </section>
+
+
+        <p id="dashboardMessage" class="dashboard-message">
+            Loading your dashboard...
+        </p>
+
+
+        <!-- PROFILE CARD -->
+        <section class="dashboard-profile-card">
+
+            <div class="dashboard-avatar" id="dashboardAvatar">
+                S
+            </div>
+
+            <div>
+
+                <h2 id="studentFullName">Student</h2>
+
+                <p id="studentEmail">Loading email...</p>
+
+                <div class="dashboard-tags">
+                    <span id="studentBranch">Branch not added</span>
+                    <span id="studentYear">Year not added</span>
+                </div>
+
+                <p class="dashboard-interests">
+                    Interests:
+                    <span id="studentInterests">Not added yet</span>
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXISTING PROGRESS STATISTICS -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <p class="dashboard-label">YOUR PROGRESS</p>
+                    <h2>Your journey at a glance</h2>
+                </div>
+
+            </div>
+
+            <div class="dashboard-stats">
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">◈</span>
+                    <p>Roadmap milestones</p>
+                    <h3 id="roadmapCount">0 / 6</h3>
+                    <span>Completed</span>
+                </div>
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">☆</span>
+                    <p>Saved opportunities</p>
+                    <h3 id="opportunityCount">0</h3>
+                    <span>Saved for later</span>
+                </div>
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">↗</span>
+                    <p>Applications</p>
+                    <h3 id="applicationCount">0</h3>
+                    <span>Marked as applied</span>
+                </div>
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">◎</span>
+                    <p>Community posts</p>
+                    <h3 id="postCount">0</h3>
+                    <span>Shared by you</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NEW: LEARNING AND BUILDING STATISTICS -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <p class="dashboard-label">WHAT YOU'RE BUILDING</p>
+                    <h2>Your learning and creation</h2>
+                </div>
+
+            </div>
+
+            <div class="dashboard-stats">
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">⌘</span>
+                    <p>Coding challenges</p>
+                    <h3 id="codingChallengeCount">0 / 3</h3>
+                    <span>Completed</span>
+                </div>
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">✧</span>
+                    <p>Skills completed</p>
+                    <h3 id="dashboardSkillCount">0</h3>
+                    <span>Skills Hub</span>
+                </div>
+
+                <div class="dashboard-stat">
+                    <span class="stat-icon">◇</span>
+                    <p>Completed projects</p>
+                    <h3 id="dashboardProjectCount">0</h3>
+                    <span>Your portfolio</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING PROGRESS -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <p class="dashboard-label">KEEP MOVING</p>
+                    <h2>Your learning progress</h2>
+                </div>
+
+                <a href="roadmap.html">Open roadmap →</a>
+
+            </div>
+
+            <div class="dashboard-progress-card">
+
+                <div class="progress-heading">
+
+                    <div>
+                        <h3>Machine Learning Engineer</h3>
+                        <p>Your roadmap completion</p>
+                    </div>
+
+                    <strong id="roadmapPercentage">0%</strong>
+
+                </div>
+
+                <div class="dashboard-progress-track">
+                    <div id="dashboardProgressBar"></div>
+                </div>
+
+                <p id="roadmapSummary">
+                    Start completing milestones to track your progress.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK ACTIONS -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <p class="dashboard-label">YOUR NEXT STEPS</p>
+                    <h2>Continue exploring</h2>
+                </div>
+
+            </div>
+
+            <div class="dashboard-action-grid">
+
+                <a href="assessment.html" class="dashboard-action-card">
+                    <span>01</span>
+                    <h3>Career assessment</h3>
+                    <p>
+                        Explore engineering domains that match your interests.
+                    </p>
+                    <b>Take assessment →</b>
+                </a>
+
+                <a href="coding-challenges.html" class="dashboard-action-card">
+                    <span>02</span>
+                    <h3>Practise coding</h3>
+                    <p>
+                        Solve Python challenges and strengthen your logic.
+                    </p>
+                    <b>Open coding lab →</b>
+                </a>
+
+                <a href="projects.html" class="dashboard-action-card">
+                    <span>03</span>
+                    <h3>Build something</h3>
+                    <p>
+                        Find project ideas and turn your knowledge into practice.
+                    </p>
+                    <b>Explore projects →</b>
+                </a>
+
+                <a href="achievements.html" class="dashboard-action-card">
+                    <span>04</span>
+                    <h3>Your achievements</h3>
+                    <p>
+                        See the milestones you've unlocked on your journey.
+                    </p>
+                    <b>View achievements →</b>
+                </a>
+
+                <a href="saved-opportunities.html" class="dashboard-action-card">
+                    <span>05</span>
+                    <h3>Saved opportunities</h3>
+                    <p>
+                        Keep track of internships, events and competitions.
+                    </p>
+                    <b>View saved items →</b>
+                </a>
+
+                <a href="community.html" class="dashboard-action-card">
+                    <span>06</span>
+                    <h3>Connect with students</h3>
+                    <p>
+                        Share ideas and see what other engineering students are doing.
+                    </p>
+                    <b>Visit community →</b>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECENT ACTIVITY -->
+        <section class="dashboard-section">
+
+            <div class="dashboard-section-heading">
+
+                <div>
+                    <p class="dashboard-label">RECENT ACTIVITY</p>
+                    <h2>Your latest updates</h2>
+                </div>
+
+                <a href="community.html">Visit community →</a>
+
+            </div>
+
+            <div id="recentActivity" class="recent-activity">
+                <p>Loading your activity...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script type="module" src="dashboard.js"></script>
+    <script type="module" src="home-auth.js"></script>
+    <script src="navbar.js"></script>
+
+</body>
+</html>

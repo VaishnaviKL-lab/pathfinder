@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Pathfinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="logo">pathfinder.</a>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+    </div>
+</nav>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <p class="eyebrow">YOUR ENGINEERING JOURNEY STARTS HERE</p>
+        <h1>Create your account.</h1>
+        <p class="auth-subtitle">
+            Join a community of engineering students who explore, learn and build.
+        </p>
+
+        <form id="signupForm">
+            <label for="fullName">Full name</label>
+            <input id="fullName" type="text" placeholder="Your full name" required>
+
+            <label for="email">College email</label>
+            <input id="email" type="email" placeholder="you@example.com" required>
+
+            <label for="branch">Engineering branch</label>
+            <select id="branch" required>
+                <option value="">Select your branch</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Information Science">Information Science</option>
+                <option value="AI & ML">AI & ML</option>
+                <option value="Electronics & Communication">Electronics & Communication</option>
+                <option value="Electrical Engineering">Electrical Engineering</option>
+                <option value="Mechanical Engineering">Mechanical Engineering</option>
+                <option value="Civil Engineering">Civil Engineering</option>
+                <option value="Aerospace Engineering">Aerospace Engineering</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="year">Current year</label>
+            <select id="year" required>
+                <option value="">Select your year</option>
+                <option value="1">First year</option>
+                <option value="2">Second year</option>
+                <option value="3">Third year</option>
+                <option value="4">Fourth year</option>
+            </select>
+
+            <label for="password">Password</label>
+            <input id="password" type="password"
+                   placeholder="Create a password" minlength="8" required>
+
+            <button type="submit" class="primary-btn" id="signupButton">
+                Create account →
+            </button>
+
+            <p id="signupMessage" class="auth-message" role="status"></p>
+        </form>
+
+        <p class="auth-switch">
+            Already have an account? <a href="login.html">Log in</a>
+        </p>
+    </section>
+</main>
+
+<script type="module" src="signup.js"></script>
+</body>
+</html>

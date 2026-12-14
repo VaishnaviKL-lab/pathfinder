@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Project Portfolio | Pathfinder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="portfolio-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            pathfinder<span>.</span>
+        </a>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="roadmap.html">My Journey</a>
+
+            <details class="nav-dropdown">
+                <summary>Discover</summary>
+                <div class="dropdown-menu">
+                    <a href="assessment.html">Career Assessment</a>
+                    <a href="roadmap.html">Learning Roadmaps</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Resources</summary>
+                <div class="dropdown-menu">
+                    <a href="projects.html">Project Discovery</a>
+                    <a href="coding-challenges.html">Coding Lab</a>
+                    <a href="skills.html">Skills Hub</a>
+                    <a href="news.html">Opportunities</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Connect</summary>
+                <div class="dropdown-menu">
+                    <a href="alumni.html">Mentors</a>
+                    <a href="community.html">Community</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary class="active">My Space</summary>
+                <div class="dropdown-menu">
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="profile.html">My Profile</a>
+                    <a href="portfolio.html" class="active">My Portfolio</a>
+                    <a href="saved-opportunities.html">My Saved Opportunities</a>
+                    <a href="opportunity-tracker.html">My Applications</a>
+                </div>
+            </details>
+
+        </div>
+
+        <div class="nav-account">
+
+            <a href="assessment.html" class="nav-button">
+                Get Started
+            </a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <span id="studentGreeting"></span>
+
+            <button
+                id="logoutButton"
+                type="button"
+                style="display:none;"
+            >
+                Logout
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PORTFOLIO CONTENT -->
+    <main class="portfolio-container">
+
+        <section class="portfolio-hero">
+
+            <p class="portfolio-eyebrow">YOUR WORK. YOUR JOURNEY.</p>
+
+            <h1>
+                Ideas become real<br>
+                <span>when you build.</span>
+            </h1>
+
+            <p>
+                Create a collection of your engineering projects.
+                Document what you've built, what you've learned
+                and what you're working towards.
+            </p>
+
+        </section>
+
+
+        <section class="portfolio-profile">
+
+            <div>
+                <p class="portfolio-eyebrow">PROJECT SHOWCASE</p>
+
+                <h2 id="portfolioName">My Portfolio</h2>
+
+                <p id="portfolioSubtitle">
+                    Engineering student | Building and experimenting
+                </p>
+            </div>
+
+            <button id="editPortfolioName" class="portfolio-outline-btn">
+                Edit introduction
+            </button>
+
+        </section>
+
+
+        <!-- PORTFOLIO STATISTICS -->
+        <section class="portfolio-stats">
+
+            <div>
+                <span>PROJECTS</span>
+                <h2 id="totalProjects">0</h2>
+            </div>
+
+            <div>
+                <span>TECHNOLOGIES</span>
+                <h2 id="totalTechnologies">0</h2>
+            </div>
+
+            <div>
+                <span>COMPLETED</span>
+                <h2 id="completedProjects">0</h2>
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT BUILDER -->
+        <section class="portfolio-builder">
+
+            <div class="portfolio-heading">
+                <div>
+                    <p class="portfolio-eyebrow">ADD TO YOUR COLLECTION</p>
+                    <h2>Build your portfolio</h2>
+                </div>
+            </div>
+
+
+            <form id="projectForm">
+
+                <input type="hidden" id="editingProjectId">
+
+                <div class="portfolio-form-grid">
+
+                    <div class="portfolio-field full-width">
+
+                        <label for="projectTitle">Project title *</label>
+
+                        <input
+                            type="text"
+                            id="projectTitle"
+                            placeholder="e.g. Pathfinder"
+                            maxlength="70"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="portfolio-field">
+
+                        <label for="projectCategory">Category *</label>
+
+                        <select id="projectCategory" required>
+
+                            <option value="">Select category</option>
+                            <option value="Web Development">Web Development</option>
+                            <option value="AI & Machine Learning">AI & Machine Learning</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Software Development">Software Development</option>
+                            <option value="Research">Research</option>
+                            <option value="Other">Other</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="portfolio-field">
+
+                        <label for="projectStatus">Project status *</label>
+
+                        <select id="projectStatus" required>
+
+                            <option value="In Progress">In Progress</option>
+                            <option value="Completed">Completed</option>
+                            <option value="Planned">Planned</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="portfolio-field full-width">
+
+                        <label for="projectDescription">
+                            Project description *
+                        </label>
+
+                        <textarea
+                            id="projectDescription"
+                            rows="4"
+                            maxlength="500"
+                            placeholder="What does your project do? What problem does it solve?"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="portfolio-field full-width">
+
+                        <label for="projectTechnologies">
+                            Technologies used *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="projectTechnologies"
+                            placeholder="HTML, CSS, JavaScript, Python..."
+                            required
+                        >
+
+                        <small>Separate technologies with commas.</small>
+
+                    </div>
+
+
+                    <div class="portfolio-field">
+
+                        <label for="githubLink">GitHub link</label>
+
+                        <input
+                            type="url"
+                            id="githubLink"
+                            placeholder="https://github.com/..."
+                        >
+
+                    </div>
+
+
+                    <div class="portfolio-field">
+
+                        <label for="demoLink">Live demo link</label>
+
+                        <input
+                            type="url"
+                            id="demoLink"
+                            placeholder="https://..."
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="portfolio-form-actions">
+
+                    <button type="button" id="cancelEdit" hidden>
+                        Cancel edit
+                    </button>
+
+                    <button type="submit" id="saveProjectBtn">
+                        + Add project
+                    </button>
+
+                </div>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+
+        <!-- MY PROJECTS -->
+        <section class="portfolio-projects">
+
+            <div class="portfolio-heading">
+
+                <div>
+                    <p class="portfolio-eyebrow">WHAT YOU'VE CREATED</p>
+                    <h2>My projects</h2>
+                </div>
+
+                <span id="projectResultCount">0 projects</span>
+
+            </div>
+
+
+            <div class="portfolio-filters">
+
+                <button class="portfolio-filter active" data-filter="All">
+                    All
+                </button>
+
+                <button class="portfolio-filter" data-filter="Web Development">
+                    Web Development
+                </button>
+
+                <button class="portfolio-filter" data-filter="AI & Machine Learning">
+                    AI & ML
+                </button>
+
+                <button class="portfolio-filter" data-filter="Electronics">
+                    Electronics
+                </button>
+
+                <button class="portfolio-filter" data-filter="Software Development">
+                    Software
+                </button>
+
+                <button class="portfolio-filter" data-filter="Research">
+                    Research
+                </button>
+
+            </div>
+
+
+            <div class="portfolio-project-grid" id="portfolioProjectGrid">
+            </div>
+
+
+            <div id="emptyPortfolio" class="empty-portfolio">
+
+                <h3>Your project collection starts here.</h3>
+
+                <p>Add your first project using the form above.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER SECTION -->
+        <section class="portfolio-footer">
+
+            <h2>Every project tells a story.</h2>
+
+            <p>Keep building. Keep documenting. Keep growing.</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- SCRIPTS -->
+    <script src="portfolio.js"></script>
+    <script type="module" src="home-auth.js"></script>
+
+    <script src="navbar.js"></script>
+
+</body>
+</html>
